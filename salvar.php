@@ -20,4 +20,4 @@ $conexao->execute_query(
 );
 
 // 4. Se chegou até aqui, deu certo
-echo "<h2>Aluno cadastrado com sucesso!</h2>";
+echo "<h2>Cadastrado com sucesso!</h2>";
