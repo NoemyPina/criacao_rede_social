@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>CanvasBattle</title>
+</head>    
+
+<body>
+    <header>
+
+    <div class="identidade">
+        <div class="logo">
+            <img src="assets/logo_canvas_battle.png" alt="Logo CanvasBattle">
+        </div>
+
+        <h1>CanvasBattle</h1>
+    </div>
+
+    <p class="frase">Escolha sua classe. Compartilhe sua arte. Entre na batalha!</p>
+
+    <nav>
+        <a href="#inicio">Início</a>
+        <a href="#classes">Classes</a>
+        <a href="#funcionamento">Como funciona</a>
+        <a href="#cadastro">Cadastro</a>
+    </nav>
+
+</header>
+
+    <main>
+
+        <section class="apresentacao" id="inicio">
+
+            <div class="barra">
+                <h2>A rede social onde a arte entra em batalha!</h2>
+            </div>
+
+            <p>
+                O CanvasBattle é uma rede social inspirada no Art Fight, onde artistas podem compartilhar suas criações, conhecer outros artistas e participar de batalhas criativas. 
+                A diferença é que, no CanvasBattle, cada usuário faz parte de uma classe que representa sua personalidade e seu estilo de participar da comunidade. 
+                O site transforma a arte em uma experiência de RPG, misturando criatividade, competição amigável e interação entre artistas.
+            </p>
+
+        </section>
+        <br>
+        <section class="classes" id="classes">
+            <h2>Conheça as três classes</h2>
+            <br>
+
+            <div class="cards">
+
+                <div class="card cavaleiro">
+                    <h3>O Cavaleiro</h3>
+                    <p>
+                        Representa coragem, lealdade e determinação.
+                        Os cavaleiros são artistas que gostam de enfrentar desafios, apoiar seus aliados e participar ativamente das batalhas.
+                    </p>
+                </div>
+
+                <div class="card arqueiro">
+                    <h3>O Arqueiro</h3>
+                    <p>
+                        Representa precisão, criatividade e estratégia.
+                        Os arqueiros são artistas observadores, que gostam de planejar suas criações e encontrar novas maneiras de surpreender os outros.
+                    </p>
+                </div>
+
+                <div class="card mago">
+                    <h3>O Mago</h3>
+                    <p>
+                        Representa imaginação, curiosidade e originalidade.
+                        Os magos exploram possibilidades, experimentam diferentes estilos e transformam ideias em verdadeiras obras mágicas.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="funcionamento" id="funcionamento">
+
+            <h2>Como funciona?</h2>
+
+            <p>
+                O CanvasBattle possui uma interface de rede social, onde os artistas podem criar seus perfis, publicar desenhos e interagir com outras pessoas.
+                Cada participante pode escolher sua classe e fazer parte de uma comunidade que valoriza a criatividade, a colaboração e a diversão.
+            </p>
+
+        </section>
+        <section class="cadastro" id="cadastro">
+
+            <div class="formulario">
+                <h2>Cadastro de Alunos</h2>
+            </div>
+            <form action="salvar.php" method="POST">
+
+                <fieldset>
+                    <legend>Suas informações</legend>
+                
+                    <label for="nome">Nome:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+                    <label for="email">Email:</label>
+                    <input type="text" id="email" name="email" placeholder="Digite seu email" required>
+
+                    <label for="senha">Senha:</label>
+                    <input type="password" id="senha" name="senha" placeholder="Crie uma senha" required>
+
+                    <label for="categoria">Categoria:</label>
+                    <select id="categoria" name="categoria" required>
+                        <option value="">Escolha sua classe</option>
+                        <option value="Cavaleiro">Cavaleiro</option>
+                        <option value="Arqueiro">Arqueiro</option>
+                        <option value="Mago">Mago</option>
+                    </select>
+
+                    <label for="contato">Contato:</label>
+                    <input type="text" id="contato" name="contato" placeholder="Digite seu contato" required>
+
+                </fieldset>
+
+                <div class="botoes">
+                    <button type="submit">Cadastrar</button>
+                    <button type="reset" class="limpar">Limpar formulário</button>
+                </div>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 CanvasBattle - Onde a criatividade entra em batalha!</p>
+    </footer>
+
+</body>
+</html>
